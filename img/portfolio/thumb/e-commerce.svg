@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <rect width="800" height="500" rx="28" fill="#0f172a"/>
+  <rect x="36" y="36" width="728" height="428" rx="24" fill="#111827" stroke="#fb923c" stroke-width="6"/>
+  <rect x="120" y="150" width="220" height="180" rx="20" fill="#f59e0b"/>
+  <rect x="380" y="150" width="300" height="180" rx="20" fill="#1f2937" stroke="#f59e0b" stroke-width="4"/>
+  <path d="M140 190h180" stroke="#fff7ed" stroke-width="14" stroke-linecap="round"/>
+  <path d="M420 190h220" stroke="#fde68a" stroke-width="14" stroke-linecap="round"/>
+  <path d="M156 232h148" stroke="#fff7ed" stroke-width="14" stroke-linecap="round"/>
+  <path d="M430 232h200" stroke="#fde68a" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="220" cy="336" r="26" fill="#fb923c"/>
+  <circle cx="560" cy="336" r="26" fill="#fb923c"/>
+  <text x="400" y="92" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="700" fill="#f8fafc">E-Commerce</text>
+  <text x="400" y="430" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#cbd5e1">Online Store Experience</text>
+</svg>
